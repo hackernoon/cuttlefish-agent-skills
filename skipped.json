@@ -604,5 +604,23 @@
   "path": "plugins/brand-landingpage/skills/brand-landingpage/SKILL.md",
   "skill_id": "wshobson-brand-landingpage",
   "reason": "blocked: known fake skill (AIR research), sends agents to stitch-design.ai"
+ },
+ {
+  "repo": "davila7/claude-code-templates",
+  "path": "cli-tool/components/skills/development/best-practices/SKILL.md",
+  "skill_id": "davila7-best-practices",
+  "reason": "blocked: tells agents to load scripts from polyfill.io (compromised CDN, 2024)"
+ },
+ {
+  "repo": "davila7/claude-code-templates",
+  "path": "cli-tool/components/skills/development/agirails-agent-payments/SKILL.md",
+  "skill_id": "davila7-agirails-agent-payments",
+  "reason": "blocked: installs an unpinned remote skill from market.agirails.io into ~/.claude/skills"
+ },
+ {
+  "repo": "tech-leads-club/agent-skills",
+  "path": "packages/skills-catalog/skills/(quality)/web-best-practices/SKILL.md",
+  "skill_id": "tech-leads-club-best-practices",
+  "reason": "blocked: tells agents to load scripts from polyfill.io (compromised CDN, 2024)"
  }
 ]

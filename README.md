@@ -53,14 +53,14 @@ Codex reads `.agents/skills/` in a project or `~/.agents/skills/` for every proj
 
 ## What's inside
 
-**<!-- COUNT -->2,805<!-- /COUNT --> skills from <!-- AUTHORS -->29<!-- /AUTHORS --> authors**, sorted into the same categories as the library:
+**<!-- COUNT -->2,802<!-- /COUNT --> skills from <!-- AUTHORS -->29<!-- /AUTHORS --> authors**, sorted into the same categories as the library:
 
 <!-- TABLE -->
 | Plugin | Skills | Install |
 |---|---:|---|
 | **HackerNoon Originals** | 1 | `/plugin install hackernoon-originals@cuttlefish` |
-| **Dev Workflow** | 530 | `/plugin install dev-workflow@cuttlefish` |
-| **Writing & Blogging** | 706 | `/plugin install writing-blogging@cuttlefish` |
+| **Dev Workflow** | 529 | `/plugin install dev-workflow@cuttlefish` |
+| **Writing & Blogging** | 704 | `/plugin install writing-blogging@cuttlefish` |
 | **Design & UI** | 130 | `/plugin install design-ui@cuttlefish` |
 | **Marketing & SEO** | 307 | `/plugin install marketing-seo@cuttlefish` |
 | **QA & Testing** | 422 | `/plugin install qa-testing@cuttlefish` |

@@ -36,6 +36,9 @@ EXCLUDE_REPOS = {
 # Individual skills that must never be republished, whatever the DB says.
 EXCLUDE_SKILLS = {
     "wshobson-brand-landingpage": "blocked: known fake skill (AIR research), sends agents to stitch-design.ai",
+    "davila7-best-practices": "blocked: tells agents to load scripts from polyfill.io (compromised CDN, 2024)",
+    "tech-leads-club-best-practices": "blocked: tells agents to load scripts from polyfill.io (compromised CDN, 2024)",
+    "davila7-agirails-agent-payments": "blocked: installs an unpinned remote skill from market.agirails.io into ~/.claude/skills",
 }
 # DB category (as shown on hackernoon.com) -> plugin folder in this repo.
 CATEGORY_SLUGS = {

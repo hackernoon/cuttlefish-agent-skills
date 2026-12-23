@@ -24,7 +24,7 @@
     {
       "name": "dev-workflow",
       "source": "./plugins/dev-workflow",
-      "description": "Planning, debugging, code review, git, agents and everyday engineering workflow skills. 530 skills from Addy Osmani, Anthony Fu, Anthropic, Cloudflare, CodeRabbit, Expo and more.",
+      "description": "Planning, debugging, code review, git, agents and everyday engineering workflow skills. 529 skills from Addy Osmani, Anthony Fu, Anthropic, Cloudflare, CodeRabbit, Expo and more.",
       "version": "0.1.0",
       "category": "Dev Workflow",
       "keywords": [
@@ -36,7 +36,7 @@
     {
       "name": "writing-blogging",
       "source": "./plugins/writing-blogging",
-      "description": "Skills for drafting, structuring and editing blog posts, docs and research writing. 706 skills from Daniel Agrici, Daniel Avila, Jesse Vincent (obra), Kostja, Matt Pocock (Total TypeScript), Microsoft and more.",
+      "description": "Skills for drafting, structuring and editing blog posts, docs and research writing. 704 skills from Daniel Agrici, Daniel Avila, Jesse Vincent (obra), Kostja, Matt Pocock (Total TypeScript), Microsoft and more.",
       "version": "0.1.0",
       "category": "Writing & Blogging",
       "keywords": [
