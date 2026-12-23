@@ -16,13 +16,15 @@ import argparse, json, os, re, shutil, subprocess, sys
 from pathlib import Path
 
 # Skills in the full library at hackernoon.com. Shown in the README; sync_sources.py updates it.
-LIBRARY_TOTAL = 2908
+LIBRARY_TOTAL = 2907
 
 ROOT = Path(__file__).resolve().parent.parent
 PLUGINS = ROOT / "plugins"
 OK_LICENSES = [("MIT License", "MIT"), ("Apache License", "Apache-2.0"),
                ("BSD", "BSD"), ("Attribution 4.0", "CC-BY-4.0")]
 BLOCK = ["All rights reserved", "Proprietary"]
+# Domains a republished skill must never send agents to (known fake/attacker-controlled).
+BLOCKED_DOMAINS = ("stitch-design.ai",)
 
 CATEGORIES = {
     "dev-workflow":      ("Dev Workflow", "Planning, debugging, code review, git, agents and everyday engineering workflow skills."),
@@ -228,6 +230,11 @@ def main():
             if not fm.get("description"):
                 skipped.append({"repo": repo, "path": where, "skill_id": entry.get("skill_id"),
                                 "reason": "no description"}); continue
+            hit = next((d for f in sdir.rglob("*") if f.is_file() and f.stat().st_size < 2_000_000
+                        for d in BLOCKED_DOMAINS if d in f.read_text(errors="ignore").lower()), None)
+            if hit:
+                skipped.append({"repo": repo, "path": where, "skill_id": entry.get("skill_id"),
+                                "reason": f"blocked: references {hit}"}); continue
             # A repo-wide "category" in sources.json wins (hand-checked, e.g. bioSkills is all
             # data-science even where the DB's keyword tagging says otherwise), then the DB's.
             cat = src.get("category") or entry.get("category")

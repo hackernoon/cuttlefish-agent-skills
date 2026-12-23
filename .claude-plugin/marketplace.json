@@ -48,7 +48,7 @@
     {
       "name": "design-ui",
       "source": "./plugins/design-ui",
-      "description": "Frontend design, brand, canvas and visual-output skills. 131 skills from Addy Osmani, Anthropic, Daniel Avila, Expo, Garry Tan, Kostja and more.",
+      "description": "Frontend design, brand, canvas and visual-output skills. 130 skills from Addy Osmani, Anthropic, Daniel Avila, Expo, Garry Tan, Kostja and more.",
       "version": "0.1.0",
       "category": "Design & UI",
       "keywords": [

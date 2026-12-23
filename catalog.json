@@ -6710,17 +6710,6 @@
   "skill_id": "anthropics-brand-guidelines"
  },
  {
-  "name": "brand-landingpage",
-  "category": "design-ui",
-  "author": "Will Shobson",
-  "repo": "wshobson/agents",
-  "path": "plugins/brand-landingpage/skills/brand-landingpage",
-  "commit": "7e2fb559cf4b824b27f1fec49fe88f7511066d26",
-  "license": "MIT",
-  "description": "Brand-first landing page designer \u2014 runs a brand-identity interview (colors, typography, shape language), then generates and iterates on a polished landing page via Stitch with deployment-ready HTML. Use when the user asks to create, design, or build a landing page, homepage, or marketing page and h",
-  "skill_id": "wshobson-brand-landingpage"
- },
- {
   "name": "brand-monitoring",
   "category": "design-ui",
   "author": "Kostja",
