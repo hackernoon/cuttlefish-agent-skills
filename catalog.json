@@ -9702,17 +9702,6 @@
   "skill_id": "garrytan-benchmark-models"
  },
  {
-  "name": "best-practices",
-  "category": "dev-workflow",
-  "author": "Tech Leads Club",
-  "repo": "tech-leads-club/agent-skills",
-  "path": "packages/skills-catalog/skills/(quality)/web-best-practices",
-  "commit": "1da2195067c14ae5d44dc615b31cb26f50ebeb91",
-  "license": "MIT",
-  "description": "Apply modern web development best practices for security, compatibility, and code quality. Use when asked to \"apply best practices\", \"security audit\", \"modernize code\", \"code quality review\", or \"check for vulnerabilities\". Do NOT use for accessibility (use web-accessibility), SEO (use seo), perform",
-  "skill_id": "tech-leads-club-best-practices"
- },
- {
   "name": "billing-automation",
   "category": "dev-workflow",
   "author": "Will Shobson",
@@ -23276,17 +23265,6 @@
   "skill_id": "davila7-llamaindex"
  },
  {
-  "name": "agirails-agent-payments",
-  "category": "writing-blogging",
-  "author": "Daniel Avila",
-  "repo": "davila7/claude-code-templates",
-  "path": "cli-tool/components/skills/development/agirails-agent-payments",
-  "commit": "17af17fca33a5de7d0eba5619cfeeabff5844723",
-  "license": "MIT",
-  "description": "AI agent payment infrastructure \u2014 ACTP escrow, x402 instant payments, USDC settlement on Base L2. Interactive onboarding: asks your preferences, generates customized agent code, and verifies setup. Covers provider/requester patterns, adapter routing, 8-state machine, pricing, disputes, and identity.",
-  "skill_id": "davila7-agirails-agent-payments"
- },
- {
   "name": "ai-agents-architect",
   "category": "writing-blogging",
   "author": "Daniel Avila",
@@ -23703,17 +23681,6 @@
   "license": "MIT",
   "description": "Benchling R&D platform integration. Access registry (DNA, proteins), inventory, ELN entries, workflows via API, build Benchling Apps, query Data Warehouse, for lab data management automation.",
   "skill_id": "davila7-benchling-integration"
- },
- {
-  "name": "best-practices",
-  "category": "writing-blogging",
-  "author": "Daniel Avila",
-  "repo": "davila7/claude-code-templates",
-  "path": "cli-tool/components/skills/development/best-practices",
-  "commit": "17af17fca33a5de7d0eba5619cfeeabff5844723",
-  "license": "MIT",
-  "description": "Apply modern web development best practices for security, compatibility, and code quality. Use when asked to \"apply best practices\", \"security audit\", \"modernize code\", \"code quality review\", or \"check for vulnerabilities\".",
-  "skill_id": "davila7-best-practices"
  },
  {
   "name": "bigquery-basics",
