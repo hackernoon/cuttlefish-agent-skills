@@ -13,7 +13,7 @@
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-open%20standard-00ff41?style=flat-square)](https://agentskills.io)
 [![GitHub stars](https://img.shields.io/github/stars/hackernoon/cuttlefish-agent-skills?style=flat-square)](https://github.com/hackernoon/cuttlefish-agent-skills/stargazers)
 
-**[→ Browse all <!-- LIB -->2,908<!-- /LIB --> skills in full text at hackernoon.com](https://hackernoon.com/skills-md-library-project-cuttlefish-md)**
+**[→ Browse all <!-- LIB -->2,907<!-- /LIB --> skills in full text at hackernoon.com](https://hackernoon.com/skills-md-library-project-cuttlefish-md)**
 
 </div>
 
@@ -53,7 +53,7 @@ Codex reads `.agents/skills/` in a project or `~/.agents/skills/` for every proj
 
 ## What's inside
 
-**<!-- COUNT -->2,806<!-- /COUNT --> skills from <!-- AUTHORS -->29<!-- /AUTHORS --> authors**, sorted into the same categories as the library:
+**<!-- COUNT -->2,805<!-- /COUNT --> skills from <!-- AUTHORS -->29<!-- /AUTHORS --> authors**, sorted into the same categories as the library:
 
 <!-- TABLE -->
 | Plugin | Skills | Install |
@@ -61,7 +61,7 @@ Codex reads `.agents/skills/` in a project or `~/.agents/skills/` for every proj
 | **HackerNoon Originals** | 1 | `/plugin install hackernoon-originals@cuttlefish` |
 | **Dev Workflow** | 530 | `/plugin install dev-workflow@cuttlefish` |
 | **Writing & Blogging** | 706 | `/plugin install writing-blogging@cuttlefish` |
-| **Design & UI** | 131 | `/plugin install design-ui@cuttlefish` |
+| **Design & UI** | 130 | `/plugin install design-ui@cuttlefish` |
 | **Marketing & SEO** | 307 | `/plugin install marketing-seo@cuttlefish` |
 | **QA & Testing** | 422 | `/plugin install qa-testing@cuttlefish` |
 | **Security** | 102 | `/plugin install security@cuttlefish` |

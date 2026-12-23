@@ -598,5 +598,11 @@
   "path": "SKILL.md",
   "skill_id": "trycourier-courier-notification-skills",
   "reason": "missing upstream (moved or deleted)"
+ },
+ {
+  "repo": "wshobson/agents",
+  "path": "plugins/brand-landingpage/skills/brand-landingpage/SKILL.md",
+  "skill_id": "wshobson-brand-landingpage",
+  "reason": "blocked: known fake skill (AIR research), sends agents to stitch-design.ai"
  }
 ]

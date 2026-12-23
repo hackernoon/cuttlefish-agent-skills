@@ -33,6 +33,10 @@ OK_LICENSES = {"MIT", "Apache-2.0", "BSD-2-Clause", "BSD-3-Clause", "BSD", "CC-B
 EXCLUDE_REPOS = {
     "hackernoon/pixel-icon-library": "already shipped by hand in plugins/hackernoon-originals",
 }
+# Individual skills that must never be republished, whatever the DB says.
+EXCLUDE_SKILLS = {
+    "wshobson-brand-landingpage": "blocked: known fake skill (AIR research), sends agents to stitch-design.ai",
+}
 # DB category (as shown on hackernoon.com) -> plugin folder in this repo.
 CATEGORY_SLUGS = {
     "Dev Workflow": "dev-workflow", "Writing & Blogging": "writing-blogging",
@@ -98,6 +102,8 @@ def main():
 
         if not sid or not repo:
             drop("missing skill_id or install_repo"); continue
+        if sid in EXCLUDE_SKILLS:
+            drop(EXCLUDE_SKILLS[sid]); continue
         if repo.lower() in EXCLUDE_REPOS:
             drop(EXCLUDE_REPOS[repo.lower()]); continue
         if r["license"] not in OK_LICENSES or r["republish"] not in ("full", ""):
